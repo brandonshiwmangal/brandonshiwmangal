@@ -7,9 +7,11 @@ I keep tactical networks running by day and build machine learning projects the 
 ### 🎓 Education & Certifications
 - 🎓 B.S. AI Development @ UMGC
 - 🎓 M.S. Applied AI @ UMGC (in progress)
-- 📜 Google Professional Machine Learning Engineer (in progress)
-- 📜 CompTIA Security+ (in progress)
-- 📜 CCNA (in progress)
+- 📜 Google Professional Machine Learning Engineer
+- 📜 Microsoft Certified: Machine Learning Operations Engineer Associate (AI‑300)
+- 📜 CompTIA Security+ (SY0-801)
+- 📜 CCNA (200-301)
+- 📜 CCNA Automation (200-901 CCNAAUTO)
 
 ---
 

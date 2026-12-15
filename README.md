@@ -39,7 +39,7 @@ Organoid intelligence is biocomputing with lab-grown neural tissue interfaced wi
 
 ## 🔧 What I Work With
 
-- 🐍 **Programming Languages:** Python, Go (learning), R (learning)
+- 🐍 **Programming Languages:** Python, R, Java, C++
 - 🗃️ **Other Languages:** SQL, Zsh, PowerShell, Bash
 - 🤖 **ML/AI:** scikit-learn, TensorFlow, Vertex AI, RAG systems
 - ☁️ **Cloud & Containers:** Google Cloud Platform (GCP), Kubernetes, Docker

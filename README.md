@@ -6,6 +6,7 @@ I keep tactical networks running by day and build machine learning projects the 
 
 ### 🎓 Education & Certifications
 - 🎓 B.S. AI Development @ UMGC
+- 🎓 B.S. Cyber Operations @ UMGC
 - 🎓 M.S. Applied AI @ UMGC (in progress)
 - 📜 Google Professional Machine Learning Engineer
 - 📜 Microsoft Certified: Machine Learning Operations Engineer Associate (AI‑300)
